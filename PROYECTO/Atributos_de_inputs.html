@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atributos de inputs</title>
+</head>
+<body>
+
+         <h1  style="text-align: center;"><span  style="background-color: rgb(100, 226, 226);color: rgb(14, 15, 15); font-size: 300%;"> Atributos de inputs</span> </h1>
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
+        <form method="get" style="text-align: center;">
+            <h4> <span style="text-align: center; background-color: rgb(101, 237, 237); color: black; font-size: 200%;">Atributos de inputs</span></h4>
+
+            <label for="name">Escribe tu Nombre</label>
+            <input type="text" name="name" id="name"  value="Ing. Leonardo Trespalacios">
+            <br>
+            <br>
+            <label for="name">Escribe tu Nombre</label>
+            <input type="text" name="name" id="name"  value="Ing. Leonardo Trespalacios" readonly>
+            <br>
+            <br>
+            <label for="name">Escribe tu Nombre</label>
+            <input type="text" name="name" id="name"  value="Ing. Leonardo Trespalacios" disabled>
+            <br>
+            <br>
+            <label for="name">Escribe tu Nombre</label>
+            <input type="text" name="name" id="name"  value="Leonardo" size="7">
+            <br>
+            <br>
+            <label for="name">Escribe tu Nombre</label>
+            <input type="text" name="name" id="name"   minlength="2" maxlength="4">
+            <br>
+            <br>
+            <label for="name">Escribe tu Nombre</label>
+            <input type="text" name="name" id="name"   minlength="2" maxlength="5">
+            <br>
+            <br>
+            <label for="number">Escribe un numero del 1 al 10<label>
+            <input type="number" name="number" id="number"   min="1" max="10">
+            <br>
+            <br>
+            <label for="date">Fecha del 27  al 30 de agosto de 2025</label>
+            <input type="date" name="Fecha limite" id="date" min="2025-08-27" max="2025-08-30"                                >
+            <br>
+            <br> 
+            <label for="range">Seleccione su nivel de 1 a 5</label> 
+            <input type="range" name="range" id="range"  min="0" max="5">
+            <br>
+            <br>
+            <!-- <label for="file">Selecciona varios archivos</label>   -->
+            <!-- <input type="file" name= "file" id= "file"  multiple>     -->
+            <label for="file">Selecciona varios archivos</label>
+            <input type="file" name="file[]" id="file" multiple>
+
+            <br>
+            <br>      
+            <input type="submit" value=" ENTRAR">
+         </form>
+
+</body>
+</html>

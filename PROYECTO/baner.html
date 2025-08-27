@@ -1,0 +1,77 @@
+<!-- Banner motivador -->
+<div class="motivation-banner" role="note" aria-label="Frase motivadora">
+  <p class="badge">hoy sí se codea 💻</p>
+</div>
+
+<style>
+  :root{
+    --bg: #0f172a;         /* fondo oscuro por defecto */
+    --fg: #e2e8f0;         /* texto */
+    --accent1: #22d3ee;    /* cian */
+    --accent2: #a78bfa;    /* violeta */
+    --ring: rgba(167,139,250,.35);
+  }
+  @media (prefers-color-scheme: light){
+    :root{
+      --bg:#ffffff; --fg:#0f172a; --ring: rgba(79,70,229,.18);
+    }
+  }
+
+  .motivation-banner{
+    font-family: system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, "Helvetica Neue", Arial, sans-serif;
+    position: relative;
+    margin: 1.25rem auto 1.75rem;
+    padding: 1.5rem 1.25rem;
+    border-radius: 16px;
+    color: var(--fg);
+    background:
+      radial-gradient(1200px 200px at 10% -10%, var(--accent1) 0%, transparent 40%),
+      radial-gradient(1200px 200px at 90% -20%, var(--accent2) 0%, transparent 40%),
+      linear-gradient(180deg, rgba(255,255,255,.04), rgba(255,255,255,0));
+    background-color: var(--bg);
+    box-shadow:
+      0 1px 0 rgba(255,255,255,.08) inset,
+      0 10px 30px rgba(2,6,23,.35);
+    border: 1px solid rgba(148,163,184,.25);
+    overflow: hidden;
+    isolation: isolate;
+  }
+
+  /* borde brillante animado */
+  .motivation-banner::after{
+    content:"";
+    position:absolute; inset:-2px;
+    border-radius: 18px;
+    background: conic-gradient(from 0deg, var(--accent1), var(--accent2), var(--accent1));
+    filter: blur(14px); opacity:.35;
+    z-index:-1;
+    animation: spin 8s linear infinite;
+  }
+  @keyframes spin { to { transform: rotate(1turn); } }
+
+  .motivation-banner h1{
+    margin: .25rem 0 0;
+    font-size: clamp(1.05rem, 1.2rem + 1vw, 1.55rem);
+    line-height: 1.35;
+    font-weight: 700;
+    letter-spacing: .2px;
+  }
+  .motivation-banner h1 span{
+    background: linear-gradient(90deg, var(--accent1), var(--accent2));
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    text-shadow: 0 0 0 rgba(0,0,0,0);
+  }
+  .motivation-banner .badge{
+    display: inline-block;
+    font-size: .8rem;
+    font-weight: 600;
+    padding: .35rem .6rem;
+    border-radius: 999px;
+    border: 1px solid rgba(148,163,184,.35);
+    background: rgba(2,6,23,.35);
+    backdrop-filter: blur(4px);
+    margin: 0 0 .5rem 0;
+  }
+</style>

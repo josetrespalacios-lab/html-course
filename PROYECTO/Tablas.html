@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
+    <title>TABLAS</title>
+    <style>
+    
+    table {font-family: arial, sans-serif; border-collapse: collapse;width: 100%;}
+    
+    td, th { border: 1px solid #dddddd;  text-align: left; padding: 8px;}
+    
+    tr:nth-child(even) {background-color: #dddddd;}
+</style>
+</head>
+<body>
+    <h1 style="text-align: center;font-size: 800%;">TABLAS EN HTML</h1>
+
+         <table> <!-- ETIQUETA DE TABLA-->
+            <tr> <!-- ETIQUETA DE FILA  (ROW)-->
+             <th>Alumno</th>  <!-- ETIQUETA DE TABLA HEADER (TITULO DE TABLA)-->
+             <th>Nombre </th>
+             <th>Apellido</th>
+             <th>Notas</th>
+            </tr> 
+          
+            <tr>
+             <th> 1</th>  
+             <td>Amara</td> <!-- ETIQUETA DE TABLA DATA  (INFORMACION DE TABLA)-->
+             <td> Trespalacios</td>
+             <td> 5.0</td>
+             </tr> 
+             <tr>
+             <th> 2</th>  
+             <td>Jeronimo</td>
+             <td> Trespalacios</td>
+             <td> 5.0</td>
+            </tr> 
+            <tr>
+             <th> 3</th>  
+             <td>Hanna</td>
+             <td>Trespalacios</td>
+             <td> 5.0</td>
+            </tr> 
+            <tr>
+            <th> 4</th>  
+             <td>Estefania</td>
+             <td>Rios</td>
+             <td> 5.0</td>
+             </tr> 
+        </table>
+       
+        <hr>
+        <br>
+        <br>
+        <hr>    
+
+        <table> <!-- ETIQUETA DE TABLA-->
+            <tr> <!-- ETIQUETA DE FILA  (ROW)-->
+             <th>Alumno</th>  <!-- ETIQUETA DE TABLA HEADER (TITULO DE TABLA)-->
+             <th colspan="2">Nombre  y Apellido</th> <!-- colspan sirve para juntar celdas-->
+             <th>Notas</th>
+             </tr> 
+          
+             <tr>
+             <th> 1</th>  
+             <td>Amara</td> <!-- ETIQUETA DE TABLA DATA  (INFORMACION DE TABLA)-->
+             <td> Trespalacios</td>
+             <td> 5.0</td>
+            </tr> 
+            
+            <tr>
+             <th> 2</th>  
+             <td>Jeronimo</td>
+             <td> Trespalacios</td>
+             <td> 5.0</td>
+             </tr> 
+            
+             <tr>
+             <th> 3</th>  
+             <td>Hanna</td>
+             <td>Trespalacios</td>
+             <td> 5.0</td>
+            </tr> 
+            
+            <tr>
+            <th> 4</th>  
+             <td>Estefania</td>
+             <td>Rios</td>
+             <td> 5.0</td>
+            </tr> 
+         </table>
+
+         <hr>
+         <br>
+         <br>
+         <hr>  
+
+
+
+         <table> <!-- ETIQUETA DE TABLA-->
+            <tr> <!-- ETIQUETA DE FILA  (ROW)-->
+             <th>Alumno</th>  <!-- ETIQUETA DE TABLA HEADER (TITULO DE TABLA)-->
+             <th>Nombre </th>
+             <th>Apellido</th>
+             <th>Notas</th>
+            </tr> 
+          
+            <tr>
+             <th> 1</th>  
+             <td>Amara</td> <!-- ETIQUETA DE TABLA DATA  (INFORMACION DE TABLA)-->
+             <td rowspan="3"> Trespalacios</td>
+             <td> 5.0</td>
+             </tr> 
+
+             <tr>
+             <th> 2</th>  
+             <td>Jeronimo</td>
+             <td> 5.0</td>
+            </tr> 
+
+            <tr>
+             <th> 3</th>  
+             <td>Hanna</td>
+             <td> 5.0</td>
+            </tr> 
+
+            <tr>
+            <th> 4</th>  
+             <td>Estefania</td>
+             <td>Rios</td>
+             <td> 5.0</td>
+            </tr> 
+        </table>
+
+
+
+         <hr>
+         <br>
+         <br>
+         <hr>  
+
+
+
+         <table> <!-- ETIQUETA DE TABLA-->
+
+            <colgroup>
+            <col span="1" style="background-color: rgb(43, 203, 208);">  <!-- Esta etiqueta sirve para  cambiar el color a las columnas-->
+            </colgroup>
+            <tr> <!-- ETIQUETA DE FILA  (ROW)-->
+             <th>Alumno</th>  <!-- ETIQUETA DE TABLA HEADER (TITULO DE TABLA)-->
+             <th>Nombre </th>
+             <th>Apellido</th>
+             <th>Notas</th>
+            </tr> 
+          
+            <tr>
+             <td> 1</td>  
+             <td>Amara</td> <!-- ETIQUETA DE TABLA DATA  (INFORMACION DE TABLA)-->
+             <td > Trespalacios</td>
+             <td> 5.0</td>
+             </tr> 
+
+             <tr>
+             <td> 2</td>  
+             <td>Jeronimo</td>
+             <td > Trespalacios</td>
+             <td> 5.0</td>
+            </tr> 
+
+            <tr>
+             <td> 3</td>  
+             <td>Hanna</td>
+             <td >Trespalacios</td>
+             <td> 5.0</td>
+            </tr> 
+
+            <tr>
+            <td> 4</td>  
+             <td>Estefania</td>
+             <td>Rios</td>
+             <td> 5.0</td>
+            </tr> 
+        </table>
+    
+</body>
+</html>
